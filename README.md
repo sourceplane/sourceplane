@@ -1,5 +1,11 @@
 # Sourceplane CLI
 
+<!-- orunbase:about:start -->
+> **From [Sourceplane](https://sourceplane.ai)**, the team behind [Orunbase](https://orunbase.com), the foundation for your software factory, and [orun](https://orun.dev/), platform discipline as code: standards, guardrails and pipelines written down as intent so coding agents work within them.
+>
+> [Orunbase baselines](https://orunbase.com/baselines/) · [orun on GitHub](https://github.com/sourceplane/orun)
+<!-- orunbase:about:end -->
+
 Sourceplane CLI is a **component-driven tool** for defining, understanding, and managing software repositories and organizations.
 
 It codifies **intent as code** — transforming specifications (defined in `intent.yaml`) into real repositories, components, and CI/CD workflows while enabling organizational introspection and architectural analysis.
